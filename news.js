@@ -4,7 +4,7 @@ let nextPage = null;
 
 
 async function loadNews() {
-  const base = `https://newsdata.io/api/1/news?apikey=${API_KEY}&q=colombia`;
+  const base = `https://newsdata.io/api/1/news?apikey=${API_KEY}&q=colombia&language=es`;
   const url = nextPage ? `${base}&page=${nextPage}` : base;
 
   try {
